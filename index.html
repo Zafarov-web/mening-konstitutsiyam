@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конституция — Объяснение</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+       
+      
+      background: url('./d5947f1eb69bd8dfd00406d0da67187e.jpg') no-repeat center center fixed;
+      background-size: cover;
+
+      transition: background 0.3s, color 0.3s;
+    }
+
+    body.dark {
+      background-color: #1a1a1a;
+      background-blend-mode: overlay;
+      color: #e6e6e6;
+    }
+
+    body.dark header { background: #001a66; }
+    body.dark nav { background: #222; border-color: #444; }
+    body.dark nav a { color: #9bb6ff; }
+    body.dark #content { background: rgba(42,42,42,0.9); box-shadow: 0 0 10px rgba(255,255,255,0.1); }
+
+    header {
+      background: rgba(0,51,153,0.85);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      border-radius: 0 0 15px 15px;
+    }
+
+    #logo { width: 50px; height: 50px; }
+    #dark-btn {
+      position: absolute;
+      right: 20px;
+      top: 20px;
+      background: white;
+      color: #003399;
+      padding: 4px 6px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    #dark-btn:hover { transform: scale(1.05); }
+
+    nav {
+      background: rgba(255,255,255,0.85);
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      border-bottom: 1px solid #ccc;
+      border-radius: 0 0 15px 15px;
+    }
+
+    nav a {
+      color: #003399;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 5px;
+      transition: 0.2s;
+      position: relative;
+    }
+
+    nav a:hover {
+      background: #e5eaff;
+      transform: translateY(-3px);
+    }
+
+    nav a:active {
+      transform: scale(0.92);
+    }
+
+    nav a.clicked {
+      background: #ccd8ff;
+      box-shadow: 0 0 12px rgba(0, 51, 153, 0.5);
+    }
+
+    #content {
+      max-width: 900px;
+      margin: 25px auto;
+      background: rgba(255,255,255,0.9);
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      line-height: 1.6;
+      animation: fadeIn 0.5s ease;
+    }
+
+    h2 { color: #003399; }
+    body.dark h2 { color: #8fb4ff; }
+
+    .section {
+      margin-top: 30px;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: 0.6s;
+    }
+
+    .section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  Конституция — простыми словами
+  <div id="dark-btn">🌙</div>
+</header>
+
+<nav>
+  <a href="#what">Что такое Конституция</a>
+  <a href="#rights">Права человека</a>
+  <a href="#duties">Обязанности граждан</a>
+  <a href="#importance">Почему важна</a>
+  <a href="#history">История</a>
+  <a href="#structure">Структура</a>
+  <a href="#facts">Факты</a>
+</nav>
+
+<div id="content">
+  <div class="section" id="what">
+    <h2>Что такое Конституция?</h2>
+    <p>Конституция — главный закон страны, по которому живёт государство и люди.</p>
+  </div>
+
+  <div class="section" id="rights">
+    <h2>Права человека</h2>
+    <ul>
+      <li>Право на жизнь</li>
+      <li>Свобода слова</li>
+      <li>Образование</li>
+      <li>Медицинская помощь</li>
+      <li>Собственность</li>
+    </ul>
+  </div>
+
+  <div class="section" id="duties">
+    <h2>Обязанности граждан</h2>
+    <ul>
+      <li>Соблюдать законы</li>
+      <li>Уважать других</li>
+      <li>Защищать страну</li>
+      <li>Беречь природу</li>
+    </ul>
+  </div>
+
+  <div class="section" id="importance">
+    <h2>Почему Конституция важна?</h2>
+    <p>Она защищает людей от несправедливости и устанавливает порядок.</p>
+  </div>
+
+  <div class="section" id="history">
+    <h2>История появления Конституции</h2>
+    <p>Современные Конституции начали появляться в XVIII веке, например Конституция США (1787).</p>
+  </div>
+
+  <div class="section" id="structure">
+    <h2>Структура Конституции</h2>
+    <p>Конституция обычно состоит из нескольких частей:</p>
+    <ul>
+      <li>Преамбула — вводная часть, описывает цели и принципы государства.</li>
+      <li>Основная часть — статьи, разделы и главы, где закреплены права, обязанности, структура власти.</li>
+      <li>Заключительные и переходные положения — правила, как Конституция применяется и изменяется.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="facts">
+    <h2>Интересные факты о Конституции</h2>
+    <ul>
+      <li>Конституция — главный закон, который стоит выше всех других законов.</li>
+      <li>Её нельзя отменить обычным решением — только через специальную процедуру.</li>
+      <li>Многие страны отмечают «День Конституции» как государственный праздник.</li>
+      <li>Конституции защищают права человека, чтобы никто не мог их нарушить.</li>
+      <li>В некоторых странах изменения в Конституцию можно внести только через референдум.</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  const sections = document.querySelectorAll('.section');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    });
+  }, { threshold: 0.3 });
+  sections.forEach(sec => observer.observe(sec));
+
+  const btn = document.getElementById("dark-btn");
+  btn.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+    btn.textContent = document.body.classList.contains("dark") ? "☀️" : "🌙";
+  });
+
+  document.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", function() {
+      this.classList.add("clicked");
+      setTimeout(() => this.classList.remove("clicked"), 300);
+    });
+  });
+</script>
+
+</body>
+</html>
